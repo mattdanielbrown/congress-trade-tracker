@@ -1,5 +1,27 @@
 [
   {
+    "bioguideId": "H001082",
+    "depiction": {
+      "attribution": "Image courtesy of the Member",
+      "imageUrl": "https://www.congress.gov/img/member/h001082_200.jpg"
+    },
+    "district": 1,
+    "name": "Hern, Kevin",
+    "partyName": "Republican",
+    "state": "Oklahoma",
+    "terms": {
+      "item": [
+        {
+          "chamber": "House of Representatives",
+          "endYear": 2026,
+          "startYear": 2018
+        }
+      ]
+    },
+    "updateDate": "2026-11-30T16:53:56Z",
+    "url": "https://api.congress.gov/v3/member/H001082?format=json"
+  },
+  {
     "bioguideId": "V000027",
     "depiction": {
       "attribution": "Collection of the U.S. House of Representatives, Gift of the U.S. Association of Former Members of Congress",
@@ -419,30 +441,5 @@
     },
     "updateDate": "2026-11-19T11:30:55Z",
     "url": "https://api.congress.gov/v3/member/B001303?format=json"
-  },
-  {
-    "bioguideId": "B001299",
-    "depiction": {
-      "attribution": "Official U.S. Senate Photo",
-      "imageUrl": "https://www.congress.gov/img/member/677d83cbfdb6cf36bbb64998_200.jpg"
-    },
-    "name": "Banks, Jim",
-    "partyName": "Republican",
-    "state": "Indiana",
-    "terms": {
-      "item": [
-        {
-          "chamber": "House of Representatives",
-          "endYear": 2025,
-          "startYear": 2017
-        },
-        {
-          "chamber": "Senate",
-          "startYear": 2025
-        }
-      ]
-    },
-    "updateDate": "2026-11-19T11:30:43Z",
-    "url": "https://api.congress.gov/v3/member/B001299?format=json"
   }
 ]
