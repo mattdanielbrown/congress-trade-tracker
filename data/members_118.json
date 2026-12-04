@@ -1,48 +1,5 @@
 [
   {
-    "bioguideId": "L000552",
-    "depiction": {
-      "attribution": "Collection of the U.S. House of Representatives",
-      "imageUrl": "https://www.congress.gov/img/member/99f9f2373d6b0b33bb29b34e46b3d4ac_200.jpg"
-    },
-    "district": 18,
-    "name": "LaHood, Ray",
-    "partyName": "Republican",
-    "state": "Illinois",
-    "terms": {
-      "item": [
-        {
-          "chamber": "House of Representatives",
-          "endYear": 2009,
-          "startYear": 1995
-        }
-      ]
-    },
-    "updateDate": "2026-12-02T21:00:28Z",
-    "url": "https://api.congress.gov/v3/member/L000552?format=json"
-  },
-  {
-    "bioguideId": "T000493",
-    "depiction": {
-      "attribution": "Image courtesy of the Member",
-      "imageUrl": "https://www.congress.gov/img/member/6b0f1b16534cdaf097b19d65_200.jpg"
-    },
-    "district": 1,
-    "name": "Tedford, Mark",
-    "partyName": "Republican",
-    "state": "Oklahoma",
-    "terms": {
-      "item": [
-        {
-          "chamber": "House of Representatives",
-          "startYear": 2026
-        }
-      ]
-    },
-    "updateDate": "2026-12-02T12:00:34Z",
-    "url": "https://api.congress.gov/v3/member/T000493?format=json"
-  },
-  {
     "bioguideId": "H001082",
     "depiction": {
       "attribution": "Image courtesy of the Member",
@@ -64,375 +21,405 @@
         }
       ]
     },
-    "updateDate": "2026-12-02T11:32:09Z",
+    "updateDate": "2026-12-03T11:32:04Z",
     "url": "https://api.congress.gov/v3/member/H001082?format=json"
   },
   {
-    "bioguideId": "K000373",
-    "depiction": {
-      "attribution": "<a href=\"http://www.senate.gov/artandhistory/history/common/generic/Photo_Collection_of_the_Senate_Historical_Office.htm\">Courtesy U.S. Senate Historical Office</a>",
-      "imageUrl": "https://www.congress.gov/img/member/a8103689114236bb987fdd2107138acd_200.jpg"
-    },
-    "name": "Kaufman, Edward E.",
-    "partyName": "Democratic",
-    "state": "Delaware",
-    "terms": {
-      "item": [
-        {
-          "chamber": "Senate",
-          "endYear": 2010,
-          "startYear": 2009
-        }
-      ]
-    },
-    "updateDate": "2026-12-01T21:00:42Z",
-    "url": "https://api.congress.gov/v3/member/K000373?format=json"
-  },
-  {
-    "bioguideId": "A000383",
-    "depiction": {
-      "attribution": "Official U.S. Senate Photo",
-      "imageUrl": "https://www.congress.gov/img/member/6b0efb2d534cdaf097b19d1c_200.jpg"
-    },
-    "name": "Armstrong, Alan",
-    "partyName": "Republican",
-    "state": "Oklahoma",
-    "terms": {
-      "item": [
-        {
-          "chamber": "Senate",
-          "endYear": 2026,
-          "startYear": 2026
-        }
-      ]
-    },
-    "updateDate": "2026-12-01T17:00:39Z",
-    "url": "https://api.congress.gov/v3/member/A000383?format=json"
-  },
-  {
-    "bioguideId": "M001244",
-    "depiction": {
-      "attribution": "Official U.S. Senate Photo",
-      "imageUrl": "https://www.congress.gov/img/member/695d82c8550dfb80c3063bee_200.jpg"
-    },
-    "name": "Moody, Ashley",
-    "partyName": "Republican",
-    "state": "Florida",
-    "terms": {
-      "item": [
-        {
-          "chamber": "Senate",
-          "startYear": 2025
-        }
-      ]
-    },
-    "updateDate": "2026-12-01T11:33:01Z",
-    "url": "https://api.congress.gov/v3/member/M001244?format=json"
-  },
-  {
-    "bioguideId": "V000027",
-    "depiction": {
-      "attribution": "Collection of the U.S. House of Representatives, Gift of the U.S. Association of Former Members of Congress",
-      "imageUrl": "https://www.congress.gov/img/member/9758b19e58526e2b600d720297c98523_200.jpg"
-    },
-    "district": 9,
-    "name": "Vander Jagt, Guy",
-    "partyName": "Republican",
-    "state": "Michigan",
-    "terms": {
-      "item": [
-        {
-          "chamber": "House of Representatives",
-          "endYear": 1993,
-          "startYear": 1965
-        }
-      ]
-    },
-    "updateDate": "2026-11-25T12:00:42Z",
-    "url": "https://api.congress.gov/v3/member/V000027?format=json"
-  },
-  {
-    "bioguideId": "C000780",
-    "depiction": {
-      "attribution": "Collection of the U.S. House of Representatives <a href=\"http://history.house.gov/Collection/Detail/15032424956?ret=True\">About this object</a>",
-      "imageUrl": "https://www.congress.gov/img/member/ab92e5effbe0db37a6b737e6d4bcdd7d_200.jpg"
-    },
-    "district": 21,
-    "name": "Corman, James C.",
-    "partyName": "Democratic",
-    "state": "California",
-    "terms": {
-      "item": [
-        {
-          "chamber": "House of Representatives",
-          "endYear": 1981,
-          "startYear": 1961
-        }
-      ]
-    },
-    "updateDate": "2026-11-25T12:00:42Z",
-    "url": "https://api.congress.gov/v3/member/C000780?format=json"
-  },
-  {
-    "bioguideId": "A000213",
-    "depiction": {
-      "attribution": "Collection of the U.S. House of Representatives",
-      "imageUrl": "https://www.congress.gov/img/member/1ecd93d774ac44829c93bd937fefab01_200.jpg"
-    },
-    "district": 4,
-    "name": "Anthony, Beryl, Jr.",
-    "partyName": "Democratic",
-    "state": "Arkansas",
-    "terms": {
-      "item": [
-        {
-          "chamber": "House of Representatives",
-          "endYear": 1993,
-          "startYear": 1979
-        }
-      ]
-    },
-    "updateDate": "2026-11-25T12:00:42Z",
-    "url": "https://api.congress.gov/v3/member/A000213?format=json"
-  },
-  {
-    "bioguideId": "F000053",
-    "depiction": {
-      "attribution": "Collection of the U.S. House of Representatives",
-      "imageUrl": "https://www.congress.gov/img/member/093d7b5d19771d8d541ca9be89314c0e_200.jpg"
-    },
-    "district": 3,
-    "name": "Fazio, Vic",
-    "partyName": "Democratic",
-    "state": "California",
-    "terms": {
-      "item": [
-        {
-          "chamber": "House of Representatives",
-          "endYear": 1999,
-          "startYear": 1979
-        }
-      ]
-    },
-    "updateDate": "2026-11-25T12:00:42Z",
-    "url": "https://api.congress.gov/v3/member/F000053?format=json"
-  },
-  {
-    "bioguideId": "M001246",
+    "bioguideId": "M001235",
     "depiction": {
       "attribution": "Image courtesy of the Member",
-      "imageUrl": "https://www.congress.gov/img/member/69eb9743277642362f6112ce_200.jpg"
+      "imageUrl": "https://www.congress.gov/img/member/677449fd0b34857ecc909131_200.jpg"
     },
-    "district": 11,
-    "name": "Mejia, Analilia",
-    "partyName": "Democratic",
-    "state": "New Jersey",
-    "terms": {
-      "item": [
-        {
-          "chamber": "House of Representatives",
-          "startYear": 2026
-        }
-      ]
-    },
-    "updateDate": "2026-11-25T08:40:40Z",
-    "url": "https://api.congress.gov/v3/member/M001246?format=json"
-  },
-  {
-    "bioguideId": "H000712",
-    "depiction": {
-      "attribution": "Collection of the U.S. House of Representatives",
-      "imageUrl": "https://www.congress.gov/img/member/0ef785848bf4b0fa49a30b0b0df48b17_200.jpg"
-    },
-    "district": 17,
-    "name": "Holden, Tim",
-    "partyName": "Democratic",
-    "state": "Pennsylvania",
-    "terms": {
-      "item": [
-        {
-          "chamber": "House of Representatives",
-          "endYear": 2013,
-          "startYear": 1993
-        }
-      ]
-    },
-    "updateDate": "2026-11-20T21:00:45Z",
-    "url": "https://api.congress.gov/v3/member/H000712?format=json"
-  },
-  {
-    "bioguideId": "S001208",
-    "depiction": {
-      "attribution": "Image courtesy of the Member",
-      "imageUrl": "https://www.congress.gov/img/member/s001208_200.jpg"
-    },
-    "name": "Slotkin, Elissa",
-    "partyName": "Democratic",
-    "state": "Michigan",
-    "terms": {
-      "item": [
-        {
-          "chamber": "House of Representatives",
-          "endYear": 2025,
-          "startYear": 2019
-        },
-        {
-          "chamber": "Senate",
-          "startYear": 2025
-        }
-      ]
-    },
-    "updateDate": "2026-11-19T11:34:15Z",
-    "url": "https://api.congress.gov/v3/member/S001208?format=json"
-  },
-  {
-    "bioguideId": "S001232",
-    "depiction": {
-      "attribution": "Official U.S. Senate Photo",
-      "imageUrl": "https://www.congress.gov/img/member/677d8231fdb6cf36bbb6498b_200.jpg"
-    },
-    "name": "Sheehy, Tim",
-    "partyName": "Republican",
-    "state": "Montana",
-    "terms": {
-      "item": [
-        {
-          "chamber": "Senate",
-          "startYear": 2025
-        }
-      ]
-    },
-    "updateDate": "2026-11-19T11:34:13Z",
-    "url": "https://api.congress.gov/v3/member/S001232?format=json"
-  },
-  {
-    "bioguideId": "S001150",
-    "depiction": {
-      "attribution": "Official U.S. Senate Photo",
-      "imageUrl": "https://www.congress.gov/img/member/677d870dfdb6cf36bbb649b3_200.jpg"
-    },
-    "name": "Schiff, Adam B.",
-    "partyName": "Democratic",
-    "state": "California",
-    "terms": {
-      "item": [
-        {
-          "chamber": "House of Representatives",
-          "endYear": 2024,
-          "startYear": 2001
-        },
-        {
-          "chamber": "Senate",
-          "startYear": 2024
-        }
-      ]
-    },
-    "updateDate": "2026-11-19T11:33:58Z",
-    "url": "https://api.congress.gov/v3/member/S001150?format=json"
-  },
-  {
-    "bioguideId": "R000584",
-    "depiction": {
-      "attribution": "<a href=\"http://www.senate.gov/artandhistory/history/common/generic/Photo_Collection_of_the_Senate_Historical_Office.htm\">Courtesy U.S. Senate Historical Office</a>",
-      "imageUrl": "https://www.congress.gov/img/member/r000584_200.jpg"
-    },
-    "name": "Risch, James E.",
-    "partyName": "Republican",
-    "state": "Idaho",
-    "terms": {
-      "item": [
-        {
-          "chamber": "Senate",
-          "startYear": 2009
-        }
-      ]
-    },
-    "updateDate": "2026-11-19T11:33:44Z",
-    "url": "https://api.congress.gov/v3/member/R000584?format=json"
-  },
-  {
-    "bioguideId": "M001242",
-    "depiction": {
-      "attribution": "Official U.S. Senate Photo",
-      "imageUrl": "https://www.congress.gov/img/member/67c8694e6159152e59828afb_200.jpg"
-    },
-    "name": "Moreno, Bernie",
-    "partyName": "Republican",
-    "state": "Ohio",
-    "terms": {
-      "item": [
-        {
-          "chamber": "Senate",
-          "startYear": 2025
-        }
-      ]
-    },
-    "updateDate": "2026-11-19T11:33:14Z",
-    "url": "https://api.congress.gov/v3/member/M001242?format=json"
-  },
-  {
-    "bioguideId": "M001243",
-    "depiction": {
-      "attribution": "Official U.S. Senate Photo",
-      "imageUrl": "https://www.congress.gov/img/member/677d85e0fdb6cf36bbb649aa_200.jpg"
-    },
-    "name": "McCormick, David",
-    "partyName": "Republican",
-    "state": "Pennsylvania",
-    "terms": {
-      "item": [
-        {
-          "chamber": "Senate",
-          "startYear": 2025
-        }
-      ]
-    },
-    "updateDate": "2026-11-19T11:33:03Z",
-    "url": "https://api.congress.gov/v3/member/M001243?format=json"
-  },
-  {
-    "bioguideId": "K000394",
-    "depiction": {
-      "attribution": "Official U.S. Senate Photo",
-      "imageUrl": "https://www.congress.gov/img/member/677d84cbfdb6cf36bbb649a1_200.jpg"
-    },
-    "name": "Kim, Andy",
-    "partyName": "Democratic",
-    "state": "New Jersey",
-    "terms": {
-      "item": [
-        {
-          "chamber": "House of Representatives",
-          "endYear": 2024,
-          "startYear": 2019
-        },
-        {
-          "chamber": "Senate",
-          "startYear": 2024
-        }
-      ]
-    },
-    "updateDate": "2026-11-19T11:32:39Z",
-    "url": "https://api.congress.gov/v3/member/K000394?format=json"
-  },
-  {
-    "bioguideId": "J000312",
-    "depiction": {
-      "attribution": "Official U.S. Senate Photo",
-      "imageUrl": "https://www.congress.gov/img/member/67c86b5e6159152e59828b1a_200.jpg"
-    },
-    "name": "Justice, James C.",
+    "district": 2,
+    "name": "Moore, Riley M.",
     "partyName": "Republican",
     "state": "West Virginia",
     "terms": {
       "item": [
         {
-          "chamber": "Senate",
+          "chamber": "House of Representatives",
           "startYear": 2025
         }
       ]
     },
-    "updateDate": "2026-11-19T11:32:30Z",
-    "url": "https://api.congress.gov/v3/member/J000312?format=json"
+    "updateDate": "2026-12-03T08:35:31Z",
+    "url": "https://api.congress.gov/v3/member/M001235?format=json"
+  },
+  {
+    "bioguideId": "W000829",
+    "depiction": {
+      "attribution": "Image courtesy of the Member",
+      "imageUrl": "https://www.congress.gov/img/member/6734b6724c72e343a6aff9e6_200.jpg"
+    },
+    "district": 8,
+    "name": "Wied, Tony",
+    "partyName": "Republican",
+    "state": "Wisconsin",
+    "terms": {
+      "item": [
+        {
+          "chamber": "House of Representatives",
+          "startYear": 2024
+        }
+      ]
+    },
+    "updateDate": "2026-12-03T08:35:31Z",
+    "url": "https://api.congress.gov/v3/member/W000829?format=json"
+  },
+  {
+    "bioguideId": "V000135",
+    "depiction": {
+      "attribution": "Image courtesy of the Member",
+      "imageUrl": "https://www.congress.gov/img/member/v000135_200.jpg"
+    },
+    "district": 3,
+    "name": "Van Orden, Derrick",
+    "partyName": "Republican",
+    "state": "Wisconsin",
+    "terms": {
+      "item": [
+        {
+          "chamber": "House of Representatives",
+          "startYear": 2023
+        }
+      ]
+    },
+    "updateDate": "2026-12-03T08:35:31Z",
+    "url": "https://api.congress.gov/v3/member/V000135?format=json"
+  },
+  {
+    "bioguideId": "H001096",
+    "depiction": {
+      "attribution": "Image courtesy of the Member",
+      "imageUrl": "https://www.congress.gov/img/member/h001096_200.jpg"
+    },
+    "name": "Hageman, Harriet M.",
+    "partyName": "Republican",
+    "state": "Wyoming",
+    "terms": {
+      "item": [
+        {
+          "chamber": "House of Representatives",
+          "startYear": 2023
+        }
+      ]
+    },
+    "updateDate": "2026-12-03T08:35:31Z",
+    "url": "https://api.congress.gov/v3/member/H001096?format=json"
+  },
+  {
+    "bioguideId": "S001159",
+    "depiction": {
+      "attribution": "Image courtesy of the Member",
+      "imageUrl": "https://www.congress.gov/img/member/s001159_200.jpg"
+    },
+    "district": 10,
+    "name": "Strickland, Marilyn",
+    "partyName": "Democratic",
+    "state": "Washington",
+    "terms": {
+      "item": [
+        {
+          "chamber": "House of Representatives",
+          "startYear": 2021
+        }
+      ]
+    },
+    "updateDate": "2026-12-03T08:35:31Z",
+    "url": "https://api.congress.gov/v3/member/S001159?format=json"
+  },
+  {
+    "bioguideId": "F000471",
+    "depiction": {
+      "attribution": "Image courtesy of the Member",
+      "imageUrl": "https://www.congress.gov/img/member/f000471_200.jpg"
+    },
+    "district": 5,
+    "name": "Fitzgerald, Scott",
+    "partyName": "Republican",
+    "state": "Wisconsin",
+    "terms": {
+      "item": [
+        {
+          "chamber": "House of Representatives",
+          "startYear": 2021
+        }
+      ]
+    },
+    "updateDate": "2026-12-03T08:35:31Z",
+    "url": "https://api.congress.gov/v3/member/F000471?format=json"
+  },
+  {
+    "bioguideId": "T000165",
+    "depiction": {
+      "attribution": "Image courtesy of the Member",
+      "imageUrl": "https://www.congress.gov/img/member/t000165_200.jpg"
+    },
+    "district": 7,
+    "name": "Tiffany, Thomas P.",
+    "partyName": "Republican",
+    "state": "Wisconsin",
+    "terms": {
+      "item": [
+        {
+          "chamber": "House of Representatives",
+          "startYear": 2020
+        }
+      ]
+    },
+    "updateDate": "2026-12-03T08:35:31Z",
+    "url": "https://api.congress.gov/v3/member/T000165?format=json"
+  },
+  {
+    "bioguideId": "M001205",
+    "depiction": {
+      "attribution": "Image courtesy of the Member",
+      "imageUrl": "https://www.congress.gov/img/member/m001205_200.jpg"
+    },
+    "district": 1,
+    "name": "Miller, Carol D.",
+    "partyName": "Republican",
+    "state": "West Virginia",
+    "terms": {
+      "item": [
+        {
+          "chamber": "House of Representatives",
+          "startYear": 2019
+        }
+      ]
+    },
+    "updateDate": "2026-12-03T08:35:31Z",
+    "url": "https://api.congress.gov/v3/member/M001205?format=json"
+  },
+  {
+    "bioguideId": "S001213",
+    "depiction": {
+      "attribution": "Image courtesy of the Member",
+      "imageUrl": "https://www.congress.gov/img/member/s001213_200.jpg"
+    },
+    "district": 1,
+    "name": "Steil, Bryan",
+    "partyName": "Republican",
+    "state": "Wisconsin",
+    "terms": {
+      "item": [
+        {
+          "chamber": "House of Representatives",
+          "startYear": 2019
+        }
+      ]
+    },
+    "updateDate": "2026-12-03T08:35:31Z",
+    "url": "https://api.congress.gov/v3/member/S001213?format=json"
+  },
+  {
+    "bioguideId": "G000576",
+    "depiction": {
+      "attribution": "Congressional Pictorial Directory",
+      "imageUrl": "https://www.congress.gov/img/member/116_rp_wi_6_grothman_glenn_200.jpg"
+    },
+    "district": 6,
+    "name": "Grothman, Glenn",
+    "partyName": "Republican",
+    "state": "Wisconsin",
+    "terms": {
+      "item": [
+        {
+          "chamber": "House of Representatives",
+          "startYear": 2015
+        }
+      ]
+    },
+    "updateDate": "2026-12-03T08:35:31Z",
+    "url": "https://api.congress.gov/v3/member/G000576?format=json"
+  },
+  {
+    "bioguideId": "P000607",
+    "depiction": {
+      "attribution": "Image courtesy of the Member",
+      "imageUrl": "https://www.congress.gov/img/member/p000607_200.jpg"
+    },
+    "district": 2,
+    "name": "Pocan, Mark",
+    "partyName": "Democratic",
+    "state": "Wisconsin",
+    "terms": {
+      "item": [
+        {
+          "chamber": "House of Representatives",
+          "startYear": 2013
+        }
+      ]
+    },
+    "updateDate": "2026-12-03T08:35:31Z",
+    "url": "https://api.congress.gov/v3/member/P000607?format=json"
+  },
+  {
+    "bioguideId": "S000510",
+    "depiction": {
+      "attribution": "Congressional Pictorial Directory",
+      "imageUrl": "https://www.congress.gov/img/member/116_rp_wa_9_smith_adam_200.jpg"
+    },
+    "district": 9,
+    "name": "Smith, Adam",
+    "partyName": "Democratic",
+    "state": "Washington",
+    "terms": {
+      "item": [
+        {
+          "chamber": "House of Representatives",
+          "startYear": 1997
+        }
+      ]
+    },
+    "updateDate": "2026-12-03T08:35:31Z",
+    "url": "https://api.congress.gov/v3/member/S000510?format=json"
+  },
+  {
+    "bioguideId": "M001160",
+    "depiction": {
+      "attribution": "Congressional Pictorial Directory",
+      "imageUrl": "https://www.congress.gov/img/member/116_rp_wi_4_moore_gwen_200.jpg"
+    },
+    "district": 4,
+    "name": "Moore, Gwen",
+    "partyName": "Democratic",
+    "state": "Wisconsin",
+    "terms": {
+      "item": [
+        {
+          "chamber": "House of Representatives",
+          "startYear": 2005
+        }
+      ]
+    },
+    "updateDate": "2026-12-03T08:35:31Z",
+    "url": "https://api.congress.gov/v3/member/M001160?format=json"
+  },
+  {
+    "bioguideId": "M001245",
+    "depiction": {
+      "attribution": "Image courtesy of the Member",
+      "imageUrl": "https://www.congress.gov/img/member/698206b2eb30d3271899373e_200.jpg"
+    },
+    "district": 18,
+    "name": "Menefee, Christian D.",
+    "partyName": "Democratic",
+    "state": "Texas",
+    "terms": {
+      "item": [
+        {
+          "chamber": "House of Representatives",
+          "startYear": 2026
+        }
+      ]
+    },
+    "updateDate": "2026-12-03T08:35:30Z",
+    "url": "https://api.congress.gov/v3/member/M001245?format=json"
+  },
+  {
+    "bioguideId": "V000139",
+    "depiction": {
+      "attribution": "Image courtesy of the Member",
+      "imageUrl": "https://www.congress.gov/img/member/6931b7d5f478c0f1228e9abe_200.jpg"
+    },
+    "district": 7,
+    "name": "Van Epps, Matt",
+    "partyName": "Republican",
+    "state": "Tennessee",
+    "terms": {
+      "item": [
+        {
+          "chamber": "House of Representatives",
+          "startYear": 2025
+        }
+      ]
+    },
+    "updateDate": "2026-12-03T08:35:30Z",
+    "url": "https://api.congress.gov/v3/member/V000139?format=json"
+  },
+  {
+    "bioguideId": "W000831",
+    "depiction": {
+      "attribution": "Image courtesy of the Member",
+      "imageUrl": "https://www.congress.gov/img/member/68c1bd4ca929c5b98220e069_200.jpg"
+    },
+    "district": 11,
+    "name": "Walkinshaw, James R.",
+    "partyName": "Democratic",
+    "state": "Virginia",
+    "terms": {
+      "item": [
+        {
+          "chamber": "House of Representatives",
+          "startYear": 2025
+        }
+      ]
+    },
+    "updateDate": "2026-12-03T08:35:30Z",
+    "url": "https://api.congress.gov/v3/member/W000831?format=json"
+  },
+  {
+    "bioguideId": "V000138",
+    "depiction": {
+      "attribution": "Image courtesy of the Member",
+      "imageUrl": "https://www.congress.gov/img/member/6774617a0b34857ecc9091b5_200.jpg"
+    },
+    "district": 7,
+    "name": "Vindman, Eugene Simon",
+    "partyName": "Democratic",
+    "state": "Virginia",
+    "terms": {
+      "item": [
+        {
+          "chamber": "House of Representatives",
+          "startYear": 2025
+        }
+      ]
+    },
+    "updateDate": "2026-12-03T08:35:30Z",
+    "url": "https://api.congress.gov/v3/member/V000138?format=json"
+  },
+  {
+    "bioguideId": "S001230",
+    "depiction": {
+      "attribution": "Image courtesy of the Member",
+      "imageUrl": "https://www.congress.gov/img/member/6797be8bc75fbc6f720e476a_200.jpg"
+    },
+    "district": 10,
+    "name": "Subramanyam, Suhas",
+    "partyName": "Democratic",
+    "state": "Virginia",
+    "terms": {
+      "item": [
+        {
+          "chamber": "House of Representatives",
+          "startYear": 2025
+        }
+      ]
+    },
+    "updateDate": "2026-12-03T08:35:30Z",
+    "url": "https://api.congress.gov/v3/member/S001230?format=json"
+  },
+  {
+    "bioguideId": "R000621",
+    "depiction": {
+      "attribution": "Image courtesy of the Member",
+      "imageUrl": "https://www.congress.gov/img/member/67745dcf0b34857ecc909173_200.jpg"
+    },
+    "district": 6,
+    "name": "Randall, Emily",
+    "partyName": "Democratic",
+    "state": "Washington",
+    "terms": {
+      "item": [
+        {
+          "chamber": "House of Representatives",
+          "startYear": 2025
+        }
+      ]
+    },
+    "updateDate": "2026-12-03T08:35:30Z",
+    "url": "https://api.congress.gov/v3/member/R000621?format=json"
   }
 ]
