@@ -21,322 +21,8 @@
         }
       ]
     },
-    "updateDate": "2026-12-03T11:32:04Z",
+    "updateDate": "2026-12-05T11:32:05Z",
     "url": "https://api.congress.gov/v3/member/H001082?format=json"
-  },
-  {
-    "bioguideId": "M001235",
-    "depiction": {
-      "attribution": "Image courtesy of the Member",
-      "imageUrl": "https://www.congress.gov/img/member/677449fd0b34857ecc909131_200.jpg"
-    },
-    "district": 2,
-    "name": "Moore, Riley M.",
-    "partyName": "Republican",
-    "state": "West Virginia",
-    "terms": {
-      "item": [
-        {
-          "chamber": "House of Representatives",
-          "startYear": 2025
-        }
-      ]
-    },
-    "updateDate": "2026-12-03T08:35:31Z",
-    "url": "https://api.congress.gov/v3/member/M001235?format=json"
-  },
-  {
-    "bioguideId": "W000829",
-    "depiction": {
-      "attribution": "Image courtesy of the Member",
-      "imageUrl": "https://www.congress.gov/img/member/6734b6724c72e343a6aff9e6_200.jpg"
-    },
-    "district": 8,
-    "name": "Wied, Tony",
-    "partyName": "Republican",
-    "state": "Wisconsin",
-    "terms": {
-      "item": [
-        {
-          "chamber": "House of Representatives",
-          "startYear": 2024
-        }
-      ]
-    },
-    "updateDate": "2026-12-03T08:35:31Z",
-    "url": "https://api.congress.gov/v3/member/W000829?format=json"
-  },
-  {
-    "bioguideId": "V000135",
-    "depiction": {
-      "attribution": "Image courtesy of the Member",
-      "imageUrl": "https://www.congress.gov/img/member/v000135_200.jpg"
-    },
-    "district": 3,
-    "name": "Van Orden, Derrick",
-    "partyName": "Republican",
-    "state": "Wisconsin",
-    "terms": {
-      "item": [
-        {
-          "chamber": "House of Representatives",
-          "startYear": 2023
-        }
-      ]
-    },
-    "updateDate": "2026-12-03T08:35:31Z",
-    "url": "https://api.congress.gov/v3/member/V000135?format=json"
-  },
-  {
-    "bioguideId": "H001096",
-    "depiction": {
-      "attribution": "Image courtesy of the Member",
-      "imageUrl": "https://www.congress.gov/img/member/h001096_200.jpg"
-    },
-    "name": "Hageman, Harriet M.",
-    "partyName": "Republican",
-    "state": "Wyoming",
-    "terms": {
-      "item": [
-        {
-          "chamber": "House of Representatives",
-          "startYear": 2023
-        }
-      ]
-    },
-    "updateDate": "2026-12-03T08:35:31Z",
-    "url": "https://api.congress.gov/v3/member/H001096?format=json"
-  },
-  {
-    "bioguideId": "S001159",
-    "depiction": {
-      "attribution": "Image courtesy of the Member",
-      "imageUrl": "https://www.congress.gov/img/member/s001159_200.jpg"
-    },
-    "district": 10,
-    "name": "Strickland, Marilyn",
-    "partyName": "Democratic",
-    "state": "Washington",
-    "terms": {
-      "item": [
-        {
-          "chamber": "House of Representatives",
-          "startYear": 2021
-        }
-      ]
-    },
-    "updateDate": "2026-12-03T08:35:31Z",
-    "url": "https://api.congress.gov/v3/member/S001159?format=json"
-  },
-  {
-    "bioguideId": "F000471",
-    "depiction": {
-      "attribution": "Image courtesy of the Member",
-      "imageUrl": "https://www.congress.gov/img/member/f000471_200.jpg"
-    },
-    "district": 5,
-    "name": "Fitzgerald, Scott",
-    "partyName": "Republican",
-    "state": "Wisconsin",
-    "terms": {
-      "item": [
-        {
-          "chamber": "House of Representatives",
-          "startYear": 2021
-        }
-      ]
-    },
-    "updateDate": "2026-12-03T08:35:31Z",
-    "url": "https://api.congress.gov/v3/member/F000471?format=json"
-  },
-  {
-    "bioguideId": "T000165",
-    "depiction": {
-      "attribution": "Image courtesy of the Member",
-      "imageUrl": "https://www.congress.gov/img/member/t000165_200.jpg"
-    },
-    "district": 7,
-    "name": "Tiffany, Thomas P.",
-    "partyName": "Republican",
-    "state": "Wisconsin",
-    "terms": {
-      "item": [
-        {
-          "chamber": "House of Representatives",
-          "startYear": 2020
-        }
-      ]
-    },
-    "updateDate": "2026-12-03T08:35:31Z",
-    "url": "https://api.congress.gov/v3/member/T000165?format=json"
-  },
-  {
-    "bioguideId": "M001205",
-    "depiction": {
-      "attribution": "Image courtesy of the Member",
-      "imageUrl": "https://www.congress.gov/img/member/m001205_200.jpg"
-    },
-    "district": 1,
-    "name": "Miller, Carol D.",
-    "partyName": "Republican",
-    "state": "West Virginia",
-    "terms": {
-      "item": [
-        {
-          "chamber": "House of Representatives",
-          "startYear": 2019
-        }
-      ]
-    },
-    "updateDate": "2026-12-03T08:35:31Z",
-    "url": "https://api.congress.gov/v3/member/M001205?format=json"
-  },
-  {
-    "bioguideId": "S001213",
-    "depiction": {
-      "attribution": "Image courtesy of the Member",
-      "imageUrl": "https://www.congress.gov/img/member/s001213_200.jpg"
-    },
-    "district": 1,
-    "name": "Steil, Bryan",
-    "partyName": "Republican",
-    "state": "Wisconsin",
-    "terms": {
-      "item": [
-        {
-          "chamber": "House of Representatives",
-          "startYear": 2019
-        }
-      ]
-    },
-    "updateDate": "2026-12-03T08:35:31Z",
-    "url": "https://api.congress.gov/v3/member/S001213?format=json"
-  },
-  {
-    "bioguideId": "G000576",
-    "depiction": {
-      "attribution": "Congressional Pictorial Directory",
-      "imageUrl": "https://www.congress.gov/img/member/116_rp_wi_6_grothman_glenn_200.jpg"
-    },
-    "district": 6,
-    "name": "Grothman, Glenn",
-    "partyName": "Republican",
-    "state": "Wisconsin",
-    "terms": {
-      "item": [
-        {
-          "chamber": "House of Representatives",
-          "startYear": 2015
-        }
-      ]
-    },
-    "updateDate": "2026-12-03T08:35:31Z",
-    "url": "https://api.congress.gov/v3/member/G000576?format=json"
-  },
-  {
-    "bioguideId": "P000607",
-    "depiction": {
-      "attribution": "Image courtesy of the Member",
-      "imageUrl": "https://www.congress.gov/img/member/p000607_200.jpg"
-    },
-    "district": 2,
-    "name": "Pocan, Mark",
-    "partyName": "Democratic",
-    "state": "Wisconsin",
-    "terms": {
-      "item": [
-        {
-          "chamber": "House of Representatives",
-          "startYear": 2013
-        }
-      ]
-    },
-    "updateDate": "2026-12-03T08:35:31Z",
-    "url": "https://api.congress.gov/v3/member/P000607?format=json"
-  },
-  {
-    "bioguideId": "S000510",
-    "depiction": {
-      "attribution": "Congressional Pictorial Directory",
-      "imageUrl": "https://www.congress.gov/img/member/116_rp_wa_9_smith_adam_200.jpg"
-    },
-    "district": 9,
-    "name": "Smith, Adam",
-    "partyName": "Democratic",
-    "state": "Washington",
-    "terms": {
-      "item": [
-        {
-          "chamber": "House of Representatives",
-          "startYear": 1997
-        }
-      ]
-    },
-    "updateDate": "2026-12-03T08:35:31Z",
-    "url": "https://api.congress.gov/v3/member/S000510?format=json"
-  },
-  {
-    "bioguideId": "M001160",
-    "depiction": {
-      "attribution": "Congressional Pictorial Directory",
-      "imageUrl": "https://www.congress.gov/img/member/116_rp_wi_4_moore_gwen_200.jpg"
-    },
-    "district": 4,
-    "name": "Moore, Gwen",
-    "partyName": "Democratic",
-    "state": "Wisconsin",
-    "terms": {
-      "item": [
-        {
-          "chamber": "House of Representatives",
-          "startYear": 2005
-        }
-      ]
-    },
-    "updateDate": "2026-12-03T08:35:31Z",
-    "url": "https://api.congress.gov/v3/member/M001160?format=json"
-  },
-  {
-    "bioguideId": "M001245",
-    "depiction": {
-      "attribution": "Image courtesy of the Member",
-      "imageUrl": "https://www.congress.gov/img/member/698206b2eb30d3271899373e_200.jpg"
-    },
-    "district": 18,
-    "name": "Menefee, Christian D.",
-    "partyName": "Democratic",
-    "state": "Texas",
-    "terms": {
-      "item": [
-        {
-          "chamber": "House of Representatives",
-          "startYear": 2026
-        }
-      ]
-    },
-    "updateDate": "2026-12-03T08:35:30Z",
-    "url": "https://api.congress.gov/v3/member/M001245?format=json"
-  },
-  {
-    "bioguideId": "V000139",
-    "depiction": {
-      "attribution": "Image courtesy of the Member",
-      "imageUrl": "https://www.congress.gov/img/member/6931b7d5f478c0f1228e9abe_200.jpg"
-    },
-    "district": 7,
-    "name": "Van Epps, Matt",
-    "partyName": "Republican",
-    "state": "Tennessee",
-    "terms": {
-      "item": [
-        {
-          "chamber": "House of Representatives",
-          "startYear": 2025
-        }
-      ]
-    },
-    "updateDate": "2026-12-03T08:35:30Z",
-    "url": "https://api.congress.gov/v3/member/V000139?format=json"
   },
   {
     "bioguideId": "W000831",
@@ -356,7 +42,7 @@
         }
       ]
     },
-    "updateDate": "2026-12-03T08:35:30Z",
+    "updateDate": "2026-12-05T08:35:29Z",
     "url": "https://api.congress.gov/v3/member/W000831?format=json"
   },
   {
@@ -377,7 +63,7 @@
         }
       ]
     },
-    "updateDate": "2026-12-03T08:35:30Z",
+    "updateDate": "2026-12-05T08:35:29Z",
     "url": "https://api.congress.gov/v3/member/V000138?format=json"
   },
   {
@@ -398,7 +84,7 @@
         }
       ]
     },
-    "updateDate": "2026-12-03T08:35:30Z",
+    "updateDate": "2026-12-05T08:35:29Z",
     "url": "https://api.congress.gov/v3/member/S001230?format=json"
   },
   {
@@ -419,7 +105,321 @@
         }
       ]
     },
-    "updateDate": "2026-12-03T08:35:30Z",
+    "updateDate": "2026-12-05T08:35:29Z",
     "url": "https://api.congress.gov/v3/member/R000621?format=json"
+  },
+  {
+    "bioguideId": "M001239",
+    "depiction": {
+      "attribution": "Image courtesy of the Member",
+      "imageUrl": "https://www.congress.gov/img/member/67744ba20b34857ecc909149_200.jpg"
+    },
+    "district": 5,
+    "name": "McGuire, John J.",
+    "partyName": "Republican",
+    "state": "Virginia",
+    "terms": {
+      "item": [
+        {
+          "chamber": "House of Representatives",
+          "startYear": 2025
+        }
+      ]
+    },
+    "updateDate": "2026-12-05T08:35:29Z",
+    "url": "https://api.congress.gov/v3/member/M001239?format=json"
+  },
+  {
+    "bioguideId": "M001235",
+    "depiction": {
+      "attribution": "Image courtesy of the Member",
+      "imageUrl": "https://www.congress.gov/img/member/677449fd0b34857ecc909131_200.jpg"
+    },
+    "district": 2,
+    "name": "Moore, Riley M.",
+    "partyName": "Republican",
+    "state": "West Virginia",
+    "terms": {
+      "item": [
+        {
+          "chamber": "House of Representatives",
+          "startYear": 2025
+        }
+      ]
+    },
+    "updateDate": "2026-12-05T08:35:29Z",
+    "url": "https://api.congress.gov/v3/member/M001235?format=json"
+  },
+  {
+    "bioguideId": "K000403",
+    "depiction": {
+      "attribution": "Image courtesy of the Member",
+      "imageUrl": "https://www.congress.gov/img/member/67742e7c0b34857ecc9090f5_200.jpg"
+    },
+    "district": 3,
+    "name": "Kennedy, Mike",
+    "partyName": "Republican",
+    "state": "Utah",
+    "terms": {
+      "item": [
+        {
+          "chamber": "House of Representatives",
+          "startYear": 2025
+        }
+      ]
+    },
+    "updateDate": "2026-12-05T08:35:29Z",
+    "url": "https://api.congress.gov/v3/member/K000403?format=json"
+  },
+  {
+    "bioguideId": "J000310",
+    "depiction": {
+      "attribution": "Image courtesy of the Member",
+      "imageUrl": "https://www.congress.gov/img/member/67742df60b34857ecc9090e9_200.jpg"
+    },
+    "district": 32,
+    "name": "Johnson, Julie",
+    "partyName": "Democratic",
+    "state": "Texas",
+    "terms": {
+      "item": [
+        {
+          "chamber": "House of Representatives",
+          "startYear": 2025
+        }
+      ]
+    },
+    "updateDate": "2026-12-05T08:35:29Z",
+    "url": "https://api.congress.gov/v3/member/J000310?format=json"
+  },
+  {
+    "bioguideId": "G000603",
+    "depiction": {
+      "attribution": "Image courtesy of the Member",
+      "imageUrl": "https://www.congress.gov/img/member/677428ac0b34857ecc9090b3_200.jpg"
+    },
+    "district": 26,
+    "name": "Gill, Brandon",
+    "partyName": "Republican",
+    "state": "Texas",
+    "terms": {
+      "item": [
+        {
+          "chamber": "House of Representatives",
+          "startYear": 2025
+        }
+      ]
+    },
+    "updateDate": "2026-12-05T08:35:29Z",
+    "url": "https://api.congress.gov/v3/member/G000603?format=json"
+  },
+  {
+    "bioguideId": "B001322",
+    "depiction": {
+      "attribution": "Image courtesy of the Member",
+      "imageUrl": "https://www.congress.gov/img/member/6774212e0b34857ecc90903a_200.jpg"
+    },
+    "district": 5,
+    "name": "Baumgartner, Michael",
+    "partyName": "Republican",
+    "state": "Washington",
+    "terms": {
+      "item": [
+        {
+          "chamber": "House of Representatives",
+          "startYear": 2025
+        }
+      ]
+    },
+    "updateDate": "2026-12-05T08:35:29Z",
+    "url": "https://api.congress.gov/v3/member/B001322?format=json"
+  },
+  {
+    "bioguideId": "W000829",
+    "depiction": {
+      "attribution": "Image courtesy of the Member",
+      "imageUrl": "https://www.congress.gov/img/member/6734b6724c72e343a6aff9e6_200.jpg"
+    },
+    "district": 8,
+    "name": "Wied, Tony",
+    "partyName": "Republican",
+    "state": "Wisconsin",
+    "terms": {
+      "item": [
+        {
+          "chamber": "House of Representatives",
+          "startYear": 2024
+        }
+      ]
+    },
+    "updateDate": "2026-12-05T08:35:29Z",
+    "url": "https://api.congress.gov/v3/member/W000829?format=json"
+  },
+  {
+    "bioguideId": "M001228",
+    "depiction": {
+      "attribution": "Image courtesy of the Member",
+      "imageUrl": "https://www.congress.gov/img/member/m001228_200.jpg"
+    },
+    "district": 2,
+    "name": "Maloy, Celeste",
+    "partyName": "Republican",
+    "state": "Utah",
+    "terms": {
+      "item": [
+        {
+          "chamber": "House of Representatives",
+          "startYear": 2023
+        }
+      ]
+    },
+    "updateDate": "2026-12-05T08:35:29Z",
+    "url": "https://api.congress.gov/v3/member/M001228?format=json"
+  },
+  {
+    "bioguideId": "M001227",
+    "depiction": {
+      "attribution": "Image courtesy of the Member",
+      "imageUrl": "https://www.congress.gov/img/member/m001227_200.jpg"
+    },
+    "district": 4,
+    "name": "McClellan, Jennifer L.",
+    "partyName": "Democratic",
+    "state": "Virginia",
+    "terms": {
+      "item": [
+        {
+          "chamber": "House of Representatives",
+          "startYear": 2023
+        }
+      ]
+    },
+    "updateDate": "2026-12-05T08:35:29Z",
+    "url": "https://api.congress.gov/v3/member/M001227?format=json"
+  },
+  {
+    "bioguideId": "V000135",
+    "depiction": {
+      "attribution": "Image courtesy of the Member",
+      "imageUrl": "https://www.congress.gov/img/member/v000135_200.jpg"
+    },
+    "district": 3,
+    "name": "Van Orden, Derrick",
+    "partyName": "Republican",
+    "state": "Wisconsin",
+    "terms": {
+      "item": [
+        {
+          "chamber": "House of Representatives",
+          "startYear": 2023
+        }
+      ]
+    },
+    "updateDate": "2026-12-05T08:35:29Z",
+    "url": "https://api.congress.gov/v3/member/V000135?format=json"
+  },
+  {
+    "bioguideId": "G000600",
+    "depiction": {
+      "attribution": "Image courtesy of the Member",
+      "imageUrl": "https://www.congress.gov/img/member/g000600_200.jpg"
+    },
+    "district": 3,
+    "name": "Perez, Marie Gluesenkamp",
+    "partyName": "Democratic",
+    "state": "Washington",
+    "terms": {
+      "item": [
+        {
+          "chamber": "House of Representatives",
+          "startYear": 2023
+        }
+      ]
+    },
+    "updateDate": "2026-12-05T08:35:29Z",
+    "url": "https://api.congress.gov/v3/member/G000600?format=json"
+  },
+  {
+    "bioguideId": "K000399",
+    "depiction": {
+      "attribution": "Image courtesy of the Member",
+      "imageUrl": "https://www.congress.gov/img/member/66b0ce45b0288a917d98f619_200.jpg"
+    },
+    "district": 2,
+    "name": "Kiggans, Jennifer A.",
+    "partyName": "Republican",
+    "state": "Virginia",
+    "terms": {
+      "item": [
+        {
+          "chamber": "House of Representatives",
+          "startYear": 2023
+        }
+      ]
+    },
+    "updateDate": "2026-12-05T08:35:29Z",
+    "url": "https://api.congress.gov/v3/member/K000399?format=json"
+  },
+  {
+    "bioguideId": "H001095",
+    "depiction": {
+      "attribution": "Image courtesy of the Member",
+      "imageUrl": "https://www.congress.gov/img/member/h001095_200.jpg"
+    },
+    "district": 38,
+    "name": "Hunt, Wesley",
+    "partyName": "Republican",
+    "state": "Texas",
+    "terms": {
+      "item": [
+        {
+          "chamber": "House of Representatives",
+          "startYear": 2023
+        }
+      ]
+    },
+    "updateDate": "2026-12-05T08:35:29Z",
+    "url": "https://api.congress.gov/v3/member/H001095?format=json"
+  },
+  {
+    "bioguideId": "H001096",
+    "depiction": {
+      "attribution": "Image courtesy of the Member",
+      "imageUrl": "https://www.congress.gov/img/member/h001096_200.jpg"
+    },
+    "name": "Hageman, Harriet M.",
+    "partyName": "Republican",
+    "state": "Wyoming",
+    "terms": {
+      "item": [
+        {
+          "chamber": "House of Representatives",
+          "startYear": 2023
+        }
+      ]
+    },
+    "updateDate": "2026-12-05T08:35:29Z",
+    "url": "https://api.congress.gov/v3/member/H001096?format=json"
+  },
+  {
+    "bioguideId": "C001130",
+    "depiction": {
+      "attribution": "Image courtesy of the Member",
+      "imageUrl": "https://www.congress.gov/img/member/c001130_200.jpg"
+    },
+    "district": 30,
+    "name": "Crockett, Jasmine",
+    "partyName": "Democratic",
+    "state": "Texas",
+    "terms": {
+      "item": [
+        {
+          "chamber": "House of Representatives",
+          "startYear": 2023
+        }
+      ]
+    },
+    "updateDate": "2026-12-05T08:35:29Z",
+    "url": "https://api.congress.gov/v3/member/C001130?format=json"
   }
 ]
