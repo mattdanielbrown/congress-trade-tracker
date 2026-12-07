@@ -1,5 +1,26 @@
 [
   {
+    "bioguideId": "T000493",
+    "depiction": {
+      "attribution": "Image courtesy of the Member",
+      "imageUrl": "https://www.congress.gov/img/member/6b0f1b16534cdaf097b19d65_200.jpg"
+    },
+    "district": 1,
+    "name": "Tedford, Mark",
+    "partyName": "Republican",
+    "state": "Oklahoma",
+    "terms": {
+      "item": [
+        {
+          "chamber": "House of Representatives",
+          "startYear": 2026
+        }
+      ]
+    },
+    "updateDate": "2026-12-07T08:40:32Z",
+    "url": "https://api.congress.gov/v3/member/T000493?format=json"
+  },
+  {
     "bioguideId": "H001082",
     "depiction": {
       "attribution": "Image courtesy of the Member",
@@ -21,7 +42,7 @@
         }
       ]
     },
-    "updateDate": "2026-12-05T11:32:05Z",
+    "updateDate": "2026-12-06T11:31:58Z",
     "url": "https://api.congress.gov/v3/member/H001082?format=json"
   },
   {
@@ -400,26 +421,5 @@
     },
     "updateDate": "2026-12-05T08:35:29Z",
     "url": "https://api.congress.gov/v3/member/H001096?format=json"
-  },
-  {
-    "bioguideId": "C001130",
-    "depiction": {
-      "attribution": "Image courtesy of the Member",
-      "imageUrl": "https://www.congress.gov/img/member/c001130_200.jpg"
-    },
-    "district": 30,
-    "name": "Crockett, Jasmine",
-    "partyName": "Democratic",
-    "state": "Texas",
-    "terms": {
-      "item": [
-        {
-          "chamber": "House of Representatives",
-          "startYear": 2023
-        }
-      ]
-    },
-    "updateDate": "2026-12-05T08:35:29Z",
-    "url": "https://api.congress.gov/v3/member/C001130?format=json"
   }
 ]
