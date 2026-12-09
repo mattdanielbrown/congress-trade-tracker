@@ -1,5 +1,31 @@
 [
   {
+    "bioguideId": "V000127",
+    "depiction": {
+      "attribution": "<a href=\"http://www.senate.gov/artandhistory/history/common/generic/Photo_Collection_of_the_Senate_Historical_Office.htm\">Courtesy U.S. Senate Historical Office</a>",
+      "imageUrl": "https://www.congress.gov/img/member/3d78664c41724bae9eff6b493ca3634c_200.jpg"
+    },
+    "name": "Vitter, David",
+    "partyName": "Republican",
+    "state": "Louisiana",
+    "terms": {
+      "item": [
+        {
+          "chamber": "House of Representatives",
+          "endYear": 2005,
+          "startYear": 1999
+        },
+        {
+          "chamber": "Senate",
+          "endYear": 2017,
+          "startYear": 2005
+        }
+      ]
+    },
+    "updateDate": "2026-12-09T17:00:32Z",
+    "url": "https://api.congress.gov/v3/member/V000127?format=json"
+  },
+  {
     "bioguideId": "T000493",
     "depiction": {
       "attribution": "Image courtesy of the Member",
@@ -401,25 +427,5 @@
     },
     "updateDate": "2026-12-05T08:35:29Z",
     "url": "https://api.congress.gov/v3/member/H001095?format=json"
-  },
-  {
-    "bioguideId": "H001096",
-    "depiction": {
-      "attribution": "Image courtesy of the Member",
-      "imageUrl": "https://www.congress.gov/img/member/h001096_200.jpg"
-    },
-    "name": "Hageman, Harriet M.",
-    "partyName": "Republican",
-    "state": "Wyoming",
-    "terms": {
-      "item": [
-        {
-          "chamber": "House of Representatives",
-          "startYear": 2023
-        }
-      ]
-    },
-    "updateDate": "2026-12-05T08:35:29Z",
-    "url": "https://api.congress.gov/v3/member/H001096?format=json"
   }
 ]
