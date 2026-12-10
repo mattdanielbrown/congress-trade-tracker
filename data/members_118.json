@@ -1,5 +1,49 @@
 [
   {
+    "bioguideId": "H000049",
+    "depiction": {
+      "attribution": "Collection of the U.S. House of Representatives",
+      "imageUrl": "https://www.congress.gov/img/member/e1e879b0dca8f9d6d82648dc35eb2efb_200.jpg"
+    },
+    "district": 7,
+    "name": "Hall, Durward",
+    "partyName": "Republican",
+    "state": "Missouri",
+    "terms": {
+      "item": [
+        {
+          "chamber": "House of Representatives",
+          "endYear": 1973,
+          "startYear": 1961
+        }
+      ]
+    },
+    "updateDate": "2026-12-09T21:00:46Z",
+    "url": "https://api.congress.gov/v3/member/H000049?format=json"
+  },
+  {
+    "bioguideId": "B000177",
+    "depiction": {
+      "attribution": "Collection of the U.S. House of Representatives",
+      "imageUrl": "https://www.congress.gov/img/member/9122de844836a2f5a1af4b8b43461f34_200.jpg"
+    },
+    "district": 5,
+    "name": "Barrett, Thomas M.",
+    "partyName": "Democratic",
+    "state": "Wisconsin",
+    "terms": {
+      "item": [
+        {
+          "chamber": "House of Representatives",
+          "endYear": 2003,
+          "startYear": 1993
+        }
+      ]
+    },
+    "updateDate": "2026-12-09T21:00:45Z",
+    "url": "https://api.congress.gov/v3/member/B000177?format=json"
+  },
+  {
     "bioguideId": "V000127",
     "depiction": {
       "attribution": "<a href=\"http://www.senate.gov/artandhistory/history/common/generic/Photo_Collection_of_the_Senate_Historical_Office.htm\">Courtesy U.S. Senate Historical Office</a>",
@@ -385,47 +429,5 @@
     },
     "updateDate": "2026-12-05T08:35:29Z",
     "url": "https://api.congress.gov/v3/member/G000600?format=json"
-  },
-  {
-    "bioguideId": "K000399",
-    "depiction": {
-      "attribution": "Image courtesy of the Member",
-      "imageUrl": "https://www.congress.gov/img/member/66b0ce45b0288a917d98f619_200.jpg"
-    },
-    "district": 2,
-    "name": "Kiggans, Jennifer A.",
-    "partyName": "Republican",
-    "state": "Virginia",
-    "terms": {
-      "item": [
-        {
-          "chamber": "House of Representatives",
-          "startYear": 2023
-        }
-      ]
-    },
-    "updateDate": "2026-12-05T08:35:29Z",
-    "url": "https://api.congress.gov/v3/member/K000399?format=json"
-  },
-  {
-    "bioguideId": "H001095",
-    "depiction": {
-      "attribution": "Image courtesy of the Member",
-      "imageUrl": "https://www.congress.gov/img/member/h001095_200.jpg"
-    },
-    "district": 38,
-    "name": "Hunt, Wesley",
-    "partyName": "Republican",
-    "state": "Texas",
-    "terms": {
-      "item": [
-        {
-          "chamber": "House of Representatives",
-          "startYear": 2023
-        }
-      ]
-    },
-    "updateDate": "2026-12-05T08:35:29Z",
-    "url": "https://api.congress.gov/v3/member/H001095?format=json"
   }
 ]
