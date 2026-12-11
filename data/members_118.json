@@ -1,5 +1,75 @@
 [
   {
+    "bioguideId": "L000508",
+    "depiction": {
+      "attribution": "Collection of the U.S. House of Representatives",
+      "imageUrl": "https://www.congress.gov/img/member/a6fd1e24001da14767341e5f608f7b25_200.jpg"
+    },
+    "district": 1,
+    "name": "Luken, Thomas A.",
+    "partyName": "Democratic",
+    "state": "Ohio",
+    "terms": {
+      "item": [
+        {
+          "chamber": "House of Representatives",
+          "endYear": 1975,
+          "startYear": 1973
+        },
+        {
+          "chamber": "House of Representatives",
+          "endYear": 1991,
+          "startYear": 1977
+        }
+      ]
+    },
+    "updateDate": "2026-12-11T21:00:38Z",
+    "url": "https://api.congress.gov/v3/member/L000508?format=json"
+  },
+  {
+    "bioguideId": "L000507",
+    "depiction": {
+      "attribution": "Collection of the U.S. House of Representatives, Gift of the U.S. Association of Former Members of Congress",
+      "imageUrl": "https://www.congress.gov/img/member/57524197025d1fb25ea668450c176a0c_200.jpg"
+    },
+    "district": 1,
+    "name": "Luken, Charles",
+    "partyName": "Democratic",
+    "state": "Ohio",
+    "terms": {
+      "item": [
+        {
+          "chamber": "House of Representatives",
+          "endYear": 1993,
+          "startYear": 1991
+        }
+      ]
+    },
+    "updateDate": "2026-12-11T21:00:37Z",
+    "url": "https://api.congress.gov/v3/member/L000507?format=json"
+  },
+  {
+    "bioguideId": "A000383",
+    "depiction": {
+      "attribution": "Official U.S. Senate Photo",
+      "imageUrl": "https://www.congress.gov/img/member/6b0efb2d534cdaf097b19d1c_200.jpg"
+    },
+    "name": "Armstrong, Alan",
+    "partyName": "Republican",
+    "state": "Oklahoma",
+    "terms": {
+      "item": [
+        {
+          "chamber": "Senate",
+          "endYear": 2026,
+          "startYear": 2026
+        }
+      ]
+    },
+    "updateDate": "2026-12-11T20:48:03Z",
+    "url": "https://api.congress.gov/v3/member/A000383?format=json"
+  },
+  {
     "bioguideId": "H000049",
     "depiction": {
       "attribution": "Collection of the U.S. House of Representatives",
@@ -366,68 +436,5 @@
     },
     "updateDate": "2026-12-05T08:35:29Z",
     "url": "https://api.congress.gov/v3/member/M001228?format=json"
-  },
-  {
-    "bioguideId": "M001227",
-    "depiction": {
-      "attribution": "Image courtesy of the Member",
-      "imageUrl": "https://www.congress.gov/img/member/m001227_200.jpg"
-    },
-    "district": 4,
-    "name": "McClellan, Jennifer L.",
-    "partyName": "Democratic",
-    "state": "Virginia",
-    "terms": {
-      "item": [
-        {
-          "chamber": "House of Representatives",
-          "startYear": 2023
-        }
-      ]
-    },
-    "updateDate": "2026-12-05T08:35:29Z",
-    "url": "https://api.congress.gov/v3/member/M001227?format=json"
-  },
-  {
-    "bioguideId": "V000135",
-    "depiction": {
-      "attribution": "Image courtesy of the Member",
-      "imageUrl": "https://www.congress.gov/img/member/v000135_200.jpg"
-    },
-    "district": 3,
-    "name": "Van Orden, Derrick",
-    "partyName": "Republican",
-    "state": "Wisconsin",
-    "terms": {
-      "item": [
-        {
-          "chamber": "House of Representatives",
-          "startYear": 2023
-        }
-      ]
-    },
-    "updateDate": "2026-12-05T08:35:29Z",
-    "url": "https://api.congress.gov/v3/member/V000135?format=json"
-  },
-  {
-    "bioguideId": "G000600",
-    "depiction": {
-      "attribution": "Image courtesy of the Member",
-      "imageUrl": "https://www.congress.gov/img/member/g000600_200.jpg"
-    },
-    "district": 3,
-    "name": "Perez, Marie Gluesenkamp",
-    "partyName": "Democratic",
-    "state": "Washington",
-    "terms": {
-      "item": [
-        {
-          "chamber": "House of Representatives",
-          "startYear": 2023
-        }
-      ]
-    },
-    "updateDate": "2026-12-05T08:35:29Z",
-    "url": "https://api.congress.gov/v3/member/G000600?format=json"
   }
 ]
