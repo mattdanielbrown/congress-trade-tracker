@@ -1,5 +1,118 @@
 [
   {
+    "bioguideId": "G000513",
+    "depiction": {
+      "attribution": "Collection of the U.S. House of Representatives",
+      "imageUrl": "https://www.congress.gov/img/member/feeea35a339ffdb7a1df09adcbde8a09_200.jpg"
+    },
+    "district": 8,
+    "name": "Gude, Gilbert",
+    "partyName": "Republican",
+    "state": "Maryland",
+    "terms": {
+      "item": [
+        {
+          "chamber": "House of Representatives",
+          "endYear": 1977,
+          "startYear": 1967
+        }
+      ]
+    },
+    "updateDate": "2026-12-15T21:00:27Z",
+    "url": "https://api.congress.gov/v3/member/G000513?format=json"
+  },
+  {
+    "bioguideId": "H001104",
+    "depiction": {
+      "attribution": "Official U.S. Senate Photo",
+      "imageUrl": "https://www.congress.gov/img/member/67f0316b1b05a5a598f7fdf3_200.jpg"
+    },
+    "name": "Husted, Jon",
+    "partyName": "Republican",
+    "state": "Ohio",
+    "terms": {
+      "item": [
+        {
+          "chamber": "Senate",
+          "endYear": 2026,
+          "startYear": 2025
+        }
+      ]
+    },
+    "updateDate": "2026-12-15T18:45:45Z",
+    "url": "https://api.congress.gov/v3/member/H001104?format=json"
+  },
+  {
+    "bioguideId": "S000248",
+    "depiction": {
+      "attribution": "Collection of the U.S. House of Representatives",
+      "imageUrl": "https://www.congress.gov/img/member/cc35bdc7590062ec18b8996d9f743afd_200.jpg"
+    },
+    "district": 15,
+    "name": "Serrano, Jose E.",
+    "partyName": "Democratic",
+    "state": "New York",
+    "terms": {
+      "item": [
+        {
+          "chamber": "House of Representatives",
+          "endYear": 2021,
+          "startYear": 1989
+        }
+      ]
+    },
+    "updateDate": "2026-12-15T17:00:36Z",
+    "url": "https://api.congress.gov/v3/member/S000248?format=json"
+  },
+  {
+    "bioguideId": "B000944",
+    "depiction": {
+      "attribution": "<a href=\"http://www.senate.gov/artandhistory/history/common/generic/Photo_Collection_of_the_Senate_Historical_Office.htm\">Courtesy U.S. Senate Historical Office</a>",
+      "imageUrl": "https://www.congress.gov/img/member/3b22e5443f6ef7a097b9a665568e0cf9_200.jpg"
+    },
+    "name": "Brown, Sherrod",
+    "partyName": "Democratic",
+    "state": "Ohio",
+    "terms": {
+      "item": [
+        {
+          "chamber": "House of Representatives",
+          "endYear": 2007,
+          "startYear": 1993
+        },
+        {
+          "chamber": "Senate",
+          "endYear": 2025,
+          "startYear": 2007
+        }
+      ]
+    },
+    "updateDate": "2026-12-15T17:00:36Z",
+    "url": "https://api.congress.gov/v3/member/B000944?format=json"
+  },
+  {
+    "bioguideId": "G000504",
+    "depiction": {
+      "attribution": "Collection of the U.S. House of Representatives",
+      "imageUrl": "https://www.congress.gov/img/member/77d2ce96109a1ee2853f9d1ecfd6b913_200.jpg"
+    },
+    "district": 2,
+    "name": "Grover, James R., Jr.",
+    "partyName": "Republican",
+    "state": "New York",
+    "terms": {
+      "item": [
+        {
+          "chamber": "House of Representatives",
+          "endYear": 1975,
+          "startYear": 1963
+        }
+      ]
+    },
+    "updateDate": "2026-12-15T12:00:32Z",
+    "url": "https://api.congress.gov/v3/member/G000504?format=json"
+  },
+  {
     "bioguideId": "B001270",
     "depiction": {
       "attribution": "Collection of the U.S. House of Representatives",
@@ -333,110 +446,5 @@
     },
     "updateDate": "2026-12-05T08:35:29Z",
     "url": "https://api.congress.gov/v3/member/M001239?format=json"
-  },
-  {
-    "bioguideId": "M001235",
-    "depiction": {
-      "attribution": "Image courtesy of the Member",
-      "imageUrl": "https://www.congress.gov/img/member/677449fd0b34857ecc909131_200.jpg"
-    },
-    "district": 2,
-    "name": "Moore, Riley M.",
-    "partyName": "Republican",
-    "state": "West Virginia",
-    "terms": {
-      "item": [
-        {
-          "chamber": "House of Representatives",
-          "startYear": 2025
-        }
-      ]
-    },
-    "updateDate": "2026-12-05T08:35:29Z",
-    "url": "https://api.congress.gov/v3/member/M001235?format=json"
-  },
-  {
-    "bioguideId": "K000403",
-    "depiction": {
-      "attribution": "Image courtesy of the Member",
-      "imageUrl": "https://www.congress.gov/img/member/67742e7c0b34857ecc9090f5_200.jpg"
-    },
-    "district": 3,
-    "name": "Kennedy, Mike",
-    "partyName": "Republican",
-    "state": "Utah",
-    "terms": {
-      "item": [
-        {
-          "chamber": "House of Representatives",
-          "startYear": 2025
-        }
-      ]
-    },
-    "updateDate": "2026-12-05T08:35:29Z",
-    "url": "https://api.congress.gov/v3/member/K000403?format=json"
-  },
-  {
-    "bioguideId": "J000310",
-    "depiction": {
-      "attribution": "Image courtesy of the Member",
-      "imageUrl": "https://www.congress.gov/img/member/67742df60b34857ecc9090e9_200.jpg"
-    },
-    "district": 32,
-    "name": "Johnson, Julie",
-    "partyName": "Democratic",
-    "state": "Texas",
-    "terms": {
-      "item": [
-        {
-          "chamber": "House of Representatives",
-          "startYear": 2025
-        }
-      ]
-    },
-    "updateDate": "2026-12-05T08:35:29Z",
-    "url": "https://api.congress.gov/v3/member/J000310?format=json"
-  },
-  {
-    "bioguideId": "G000603",
-    "depiction": {
-      "attribution": "Image courtesy of the Member",
-      "imageUrl": "https://www.congress.gov/img/member/677428ac0b34857ecc9090b3_200.jpg"
-    },
-    "district": 26,
-    "name": "Gill, Brandon",
-    "partyName": "Republican",
-    "state": "Texas",
-    "terms": {
-      "item": [
-        {
-          "chamber": "House of Representatives",
-          "startYear": 2025
-        }
-      ]
-    },
-    "updateDate": "2026-12-05T08:35:29Z",
-    "url": "https://api.congress.gov/v3/member/G000603?format=json"
-  },
-  {
-    "bioguideId": "B001322",
-    "depiction": {
-      "attribution": "Image courtesy of the Member",
-      "imageUrl": "https://www.congress.gov/img/member/6774212e0b34857ecc90903a_200.jpg"
-    },
-    "district": 5,
-    "name": "Baumgartner, Michael",
-    "partyName": "Republican",
-    "state": "Washington",
-    "terms": {
-      "item": [
-        {
-          "chamber": "House of Representatives",
-          "startYear": 2025
-        }
-      ]
-    },
-    "updateDate": "2026-12-05T08:35:29Z",
-    "url": "https://api.congress.gov/v3/member/B001322?format=json"
   }
 ]
