@@ -1,5 +1,35 @@
 [
   {
+    "bioguideId": "B000944",
+    "depiction": {
+      "attribution": "<a href=\"http://www.senate.gov/artandhistory/history/common/generic/Photo_Collection_of_the_Senate_Historical_Office.htm\">Courtesy U.S. Senate Historical Office</a>",
+      "imageUrl": "https://www.congress.gov/img/member/3b22e5443f6ef7a097b9a665568e0cf9_200.jpg"
+    },
+    "name": "Brown, Sherrod",
+    "partyName": "Democratic",
+    "state": "Ohio",
+    "terms": {
+      "item": [
+        {
+          "chamber": "House of Representatives",
+          "endYear": 2007,
+          "startYear": 1993
+        },
+        {
+          "chamber": "Senate",
+          "endYear": 2023,
+          "startYear": 2007
+        },
+        {
+          "chamber": "Senate",
+          "startYear": 2025
+        }
+      ]
+    },
+    "updateDate": "2026-12-16T11:30:57Z",
+    "url": "https://api.congress.gov/v3/member/B000944?format=json"
+  },
+  {
     "bioguideId": "G000513",
     "depiction": {
       "attribution": "Collection of the U.S. House of Representatives",
@@ -63,32 +93,6 @@
     },
     "updateDate": "2026-12-15T17:00:36Z",
     "url": "https://api.congress.gov/v3/member/S000248?format=json"
-  },
-  {
-    "bioguideId": "B000944",
-    "depiction": {
-      "attribution": "<a href=\"http://www.senate.gov/artandhistory/history/common/generic/Photo_Collection_of_the_Senate_Historical_Office.htm\">Courtesy U.S. Senate Historical Office</a>",
-      "imageUrl": "https://www.congress.gov/img/member/3b22e5443f6ef7a097b9a665568e0cf9_200.jpg"
-    },
-    "name": "Brown, Sherrod",
-    "partyName": "Democratic",
-    "state": "Ohio",
-    "terms": {
-      "item": [
-        {
-          "chamber": "House of Representatives",
-          "endYear": 2007,
-          "startYear": 1993
-        },
-        {
-          "chamber": "Senate",
-          "endYear": 2025,
-          "startYear": 2007
-        }
-      ]
-    },
-    "updateDate": "2026-12-15T17:00:36Z",
-    "url": "https://api.congress.gov/v3/member/B000944?format=json"
   },
   {
     "bioguideId": "G000504",
