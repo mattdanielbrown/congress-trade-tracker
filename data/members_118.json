@@ -1,5 +1,51 @@
 [
   {
+    "bioguideId": "S001208",
+    "depiction": {
+      "attribution": "Official U.S. Senate Photo",
+      "imageUrl": "https://www.congress.gov/img/member/6b243cfbfce0a8b6bfcc04dc_200.jpg"
+    },
+    "name": "Slotkin, Elissa",
+    "partyName": "Democratic",
+    "state": "Michigan",
+    "terms": {
+      "item": [
+        {
+          "chamber": "House of Representatives",
+          "endYear": 2025,
+          "startYear": 2019
+        },
+        {
+          "chamber": "Senate",
+          "startYear": 2025
+        }
+      ]
+    },
+    "updateDate": "2026-12-17T21:00:27Z",
+    "url": "https://api.congress.gov/v3/member/S001208?format=json"
+  },
+  {
+    "bioguideId": "J000300",
+    "depiction": {
+      "attribution": "Official U.S. Senate Photo",
+      "imageUrl": "https://www.congress.gov/img/member/6b243f3cfce0a8b6bfcc04ed_200.jpg"
+    },
+    "name": "Jones, Doug",
+    "partyName": "Democratic",
+    "state": "Alabama",
+    "terms": {
+      "item": [
+        {
+          "chamber": "Senate",
+          "endYear": 2021,
+          "startYear": 2018
+        }
+      ]
+    },
+    "updateDate": "2026-12-17T21:00:26Z",
+    "url": "https://api.congress.gov/v3/member/J000300?format=json"
+  },
+  {
     "bioguideId": "H000168",
     "depiction": {
       "attribution": "Collection of the U.S. House of Representatives",
@@ -410,47 +456,5 @@
     },
     "updateDate": "2026-12-05T08:35:29Z",
     "url": "https://api.congress.gov/v3/member/W000831?format=json"
-  },
-  {
-    "bioguideId": "V000138",
-    "depiction": {
-      "attribution": "Image courtesy of the Member",
-      "imageUrl": "https://www.congress.gov/img/member/6774617a0b34857ecc9091b5_200.jpg"
-    },
-    "district": 7,
-    "name": "Vindman, Eugene Simon",
-    "partyName": "Democratic",
-    "state": "Virginia",
-    "terms": {
-      "item": [
-        {
-          "chamber": "House of Representatives",
-          "startYear": 2025
-        }
-      ]
-    },
-    "updateDate": "2026-12-05T08:35:29Z",
-    "url": "https://api.congress.gov/v3/member/V000138?format=json"
-  },
-  {
-    "bioguideId": "S001230",
-    "depiction": {
-      "attribution": "Image courtesy of the Member",
-      "imageUrl": "https://www.congress.gov/img/member/6797be8bc75fbc6f720e476a_200.jpg"
-    },
-    "district": 10,
-    "name": "Subramanyam, Suhas",
-    "partyName": "Democratic",
-    "state": "Virginia",
-    "terms": {
-      "item": [
-        {
-          "chamber": "House of Representatives",
-          "startYear": 2025
-        }
-      ]
-    },
-    "updateDate": "2026-12-05T08:35:29Z",
-    "url": "https://api.congress.gov/v3/member/S001230?format=json"
   }
 ]
