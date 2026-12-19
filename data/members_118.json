@@ -1,5 +1,27 @@
 [
   {
+    "bioguideId": "B001311",
+    "depiction": {
+      "attribution": "Collection of the U.S. House of Representatives",
+      "imageUrl": "https://www.congress.gov/img/member/6f4fa2f902c9c7d7d2de4b3dc03779c0_200.jpg"
+    },
+    "district": 8,
+    "name": "Bishop, Dan",
+    "partyName": "Republican",
+    "state": "North Carolina",
+    "terms": {
+      "item": [
+        {
+          "chamber": "House of Representatives",
+          "endYear": 2025,
+          "startYear": 2019
+        }
+      ]
+    },
+    "updateDate": "2026-12-18T17:00:21Z",
+    "url": "https://api.congress.gov/v3/member/B001311?format=json"
+  },
+  {
     "bioguideId": "S001208",
     "depiction": {
       "attribution": "Official U.S. Senate Photo",
@@ -107,12 +129,7 @@
         },
         {
           "chamber": "Senate",
-          "endYear": 2023,
           "startYear": 2007
-        },
-        {
-          "chamber": "Senate",
-          "startYear": 2025
         }
       ]
     },
@@ -435,26 +452,5 @@
     },
     "updateDate": "2026-12-06T11:31:58Z",
     "url": "https://api.congress.gov/v3/member/H001082?format=json"
-  },
-  {
-    "bioguideId": "W000831",
-    "depiction": {
-      "attribution": "Image courtesy of the Member",
-      "imageUrl": "https://www.congress.gov/img/member/68c1bd4ca929c5b98220e069_200.jpg"
-    },
-    "district": 11,
-    "name": "Walkinshaw, James R.",
-    "partyName": "Democratic",
-    "state": "Virginia",
-    "terms": {
-      "item": [
-        {
-          "chamber": "House of Representatives",
-          "startYear": 2025
-        }
-      ]
-    },
-    "updateDate": "2026-12-05T08:35:29Z",
-    "url": "https://api.congress.gov/v3/member/W000831?format=json"
   }
 ]
