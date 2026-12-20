@@ -1,5 +1,26 @@
 [
   {
+    "bioguideId": "M001085",
+    "depiction": {
+      "attribution": "<a href=\"http://www.senate.gov/artandhistory/history/common/generic/Photo_Collection_of_the_Senate_Historical_Office.htm\">Courtesy U.S. Senate Historical Office</a>",
+      "imageUrl": "https://www.congress.gov/img/member/545a69e0bfe76dd3216ea2e9dd3513ef_200.jpg"
+    },
+    "name": "Murkowski, Frank H.",
+    "partyName": "Republican",
+    "state": "Alaska",
+    "terms": {
+      "item": [
+        {
+          "chamber": "Senate",
+          "endYear": 2002,
+          "startYear": 1981
+        }
+      ]
+    },
+    "updateDate": "2026-12-19T12:00:24Z",
+    "url": "https://api.congress.gov/v3/member/M001085?format=json"
+  },
+  {
     "bioguideId": "B001311",
     "depiction": {
       "attribution": "Collection of the U.S. House of Representatives",
@@ -427,30 +448,5 @@
     },
     "updateDate": "2026-12-07T08:40:32Z",
     "url": "https://api.congress.gov/v3/member/T000493?format=json"
-  },
-  {
-    "bioguideId": "H001082",
-    "depiction": {
-      "attribution": "Image courtesy of the Member",
-      "imageUrl": "https://www.congress.gov/img/member/h001082_200.jpg"
-    },
-    "name": "Hern, Kevin",
-    "partyName": "Republican",
-    "state": "Oklahoma",
-    "terms": {
-      "item": [
-        {
-          "chamber": "House of Representatives",
-          "endYear": 2026,
-          "startYear": 2018
-        },
-        {
-          "chamber": "Senate",
-          "startYear": 2026
-        }
-      ]
-    },
-    "updateDate": "2026-12-06T11:31:58Z",
-    "url": "https://api.congress.gov/v3/member/H001082?format=json"
   }
 ]
