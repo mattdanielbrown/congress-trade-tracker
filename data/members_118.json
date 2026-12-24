@@ -1,5 +1,27 @@
 [
   {
+    "bioguideId": "H000281",
+    "depiction": {
+      "attribution": "Collection of the U.S. House of Representatives",
+      "imageUrl": "https://www.congress.gov/img/member/4df0d2de4d30ab57ecd82e506a3ee2f3_200.jpg"
+    },
+    "district": 6,
+    "name": "Harsha, William H.",
+    "partyName": "Republican",
+    "state": "Ohio",
+    "terms": {
+      "item": [
+        {
+          "chamber": "House of Representatives",
+          "endYear": 1981,
+          "startYear": 1961
+        }
+      ]
+    },
+    "updateDate": "2026-12-23T17:00:22Z",
+    "url": "https://api.congress.gov/v3/member/H000281?format=json"
+  },
+  {
     "bioguideId": "M001085",
     "depiction": {
       "attribution": "<a href=\"http://www.senate.gov/artandhistory/history/common/generic/Photo_Collection_of_the_Senate_Historical_Office.htm\">Courtesy U.S. Senate Historical Office</a>",
@@ -427,26 +449,5 @@
     },
     "updateDate": "2026-12-09T17:00:32Z",
     "url": "https://api.congress.gov/v3/member/V000127?format=json"
-  },
-  {
-    "bioguideId": "T000493",
-    "depiction": {
-      "attribution": "Image courtesy of the Member",
-      "imageUrl": "https://www.congress.gov/img/member/6b0f1b16534cdaf097b19d65_200.jpg"
-    },
-    "district": 1,
-    "name": "Tedford, Mark",
-    "partyName": "Republican",
-    "state": "Oklahoma",
-    "terms": {
-      "item": [
-        {
-          "chamber": "House of Representatives",
-          "startYear": 2026
-        }
-      ]
-    },
-    "updateDate": "2026-12-07T08:40:32Z",
-    "url": "https://api.congress.gov/v3/member/T000493?format=json"
   }
 ]
